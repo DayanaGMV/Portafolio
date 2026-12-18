@@ -16,9 +16,9 @@
 .hero-photo img{width:100%;height:100%;object-fit:contain;object-position:bottom;display:block}
 .hero-photo img[hidden]{display:none}
 @media(max-width:850px){.hero{height:auto;max-height:none;min-height:950px;align-items:flex-start;padding-bottom:520px}.hero-copy{max-width:100%}.hero-photo{width:55%;height:420px;bottom:90px}}
-.project-image img{position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover}
-.project-image img[hidden]{display:none}
-.image-number{z-index:2;text-shadow:0 1px 6px #000}
-.about-photo img{position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover}
+.project-image img{position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover}.project-image img[hidden]{display:none}.image-number{z-index:2;text-shadow:0 1px 6px #000}
+/* Foto de Sobre mí */
+.about-photo{overflow:hidden}
+.about-photo img{position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover;object-position:center top}
 .about-photo img[hidden]{display:none}
 .about-photo .photo-index{z-index:2;text-shadow:0 1px 6px #000}
